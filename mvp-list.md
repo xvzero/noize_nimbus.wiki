@@ -1,27 +1,29 @@
+# MVP List
+-------------
 NoizeNimbus, a soundcloud clone, is a social media application that allows users to publicly share songs and playlists that can be viewed and liked by other users.
 
-## 1. Hosting on Heroku
+### 1. Hosting on Heroku
 
-## 2. New account creation, login, and guest/demo login
+### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (uploading songs/playlists)
 
-## 3. Songs
+### 3. Songs
 * Logged in users can upload songs
 * Logged in users can like/repost/share songs
 * Logged in users can add songs to playlists
 * Users can view a list of songs
 
-## 4. Playing Songs with Progress Bar with Continuous Play
+### 4. Playing Songs with Progress Bar with Continuous Play
 * Songs are played without being disrupted when there are page redirects
 * Progress bar is interactive and displays current song information
 
-## 5. Comments
+### 5. Comments
 * Logged in users can comment on songs
 
-## 6. Dashboard and Profile
+### 6. Dashboard and Profile
 * Users have a public profile of their activities and information
 * Users can visit other user pages
 
-## 7. Production README
+### 7. Production README

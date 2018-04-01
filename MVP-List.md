@@ -7,12 +7,11 @@ NoizeNimbus, a soundcloud clone, is a social media application that allows users
 ### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (uploading songs/playlists)
+* Users can't use certain features without logging in (uploading songs)
 
 ### 3. Songs
-* Logged in users can upload songs
+* Logged in users can upload/edit songs
 * Logged in users can like/repost/share songs
-* Logged in users can add songs to playlists
 * Users can view a list of songs
 
 ### 4. Playing Songs with Progress Bar with Continuous Play

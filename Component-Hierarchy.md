@@ -12,3 +12,10 @@
   - SessionForm
 
 ![](https://i.imgur.com/jkzUHxe.png)
+
+## Dashboard / Profile
+- PostIndexContainer / ProfileIndexContainer
+  - PostIndex
+    -PostItemIndex
+
+![](https://imgur.com/kbiZmSW)

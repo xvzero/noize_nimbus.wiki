@@ -13,7 +13,7 @@
 
 ![](https://i.imgur.com/jkzUHxe.png)
 
-## Dashboard / Profile
+## Dashboard
 - PostIndexContainer
   - PostIndex
     -PostItemIndex
@@ -30,6 +30,12 @@
   - PostShow
 
 ![](https://i.imgur.com/OR2VdJ8.png)
+
+## Post Upload / Edit
+- PostFormContainer
+  - PostForm
+
+![](https://i.imgur.com/g0Mnffa.png)
 
 ## Site Search
 - SiteSearchIndexContainer

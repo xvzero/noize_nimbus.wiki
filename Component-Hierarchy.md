@@ -1,13 +1,13 @@
 ## NoizeNimbus Component Hierarchy
 
-### General
+## General
 - App
   - NavBar
   - Main
   - Footer
   - ProgressBar
 
-### Session Form
+## Session Form
 - SessionFormContainer
   - SessionForm
 

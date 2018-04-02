@@ -1,4 +1,4 @@
-# MVP List
+# NoizeNimbus MVP List
 
 NoizeNimbus, a soundcloud clone, is a social media application that allows users to publicly share songs and playlists that can be viewed and liked by other users.
 

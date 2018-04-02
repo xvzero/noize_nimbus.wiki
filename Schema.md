@@ -123,6 +123,13 @@ _**BONUS**_
 | track_id | integer | not null |
 | tag_id | integer | not null |
 
+## playlist_tags
+| column | data type | details |
+| :------------ | :------------ | :------------ |
+| id | integer | not null, primary key |
+| playlist_id | integer | not null |
+| tag_id | integer | not null |
+
 ## track_reposts
 | column | data type | details |
 | :------------ | :------------ | :------------ |

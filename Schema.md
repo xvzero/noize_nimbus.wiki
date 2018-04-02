@@ -60,7 +60,6 @@
 _**BONUS**_
 ***
 
-
 ## playlists
 | column | data type | details |
 | :------------ | :------------ | :------------ |
@@ -109,6 +108,13 @@ _**BONUS**_
 | id | integer | not null, primary key |
 | user_id | integer | not null |
 | playlist_id | integer | not null |
+
+## user_follows
+| column | data type | details |
+| :------------ | :------------ | :------------ |
+| id | integer | not null, primary key |
+| user_id | integer | not null |
+| user_id | integer | not null |
 
 ## track_tags
 | column | data type | details |

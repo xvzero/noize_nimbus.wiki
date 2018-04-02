@@ -1,13 +1,13 @@
 # NoizeNimbus Routes
 
 ## Frontend Routes
-- `/` - splash page
-- `/stream` - home page
-- `/upload` - song upload
-- `/profile_url` - user profile
-- `/profile_url/tracks` - user tracks
-- `/profile_url/playlists` - user playlists
-- `/profile_url/reposts` - user reposts
+- `/` **- splash page**
+- `/stream` **- home page**
+- `/upload` **- song upload**
+- `/profile_url` **- user profile**
+- `/profile_url/tracks` **- user tracks**
+- `/profile_url/playlists` _- user playlists_
+- `/profile_url/reposts` _- user reposts_
 
 ## API Endpoints
 ### `users`

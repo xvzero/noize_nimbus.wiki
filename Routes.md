@@ -14,6 +14,10 @@
 - `GET /api/users` - returns users for search feature
 - `POST /api/users` - sign up
 
+## `session`
+- `POST /api/session` - login
+- `DELETE /api/session` - logout
+
 ### `tracks`
 - `GET /api/tracks` - returns tracks for search feature
 - `GET /api/tracks/:id` - returns track
@@ -37,8 +41,30 @@
 - `PATCH /api/playlists/:id` - edit playlist
 - `DELETE /api/playlists/:id` - delete playlist
 
+### `tags`
+- `POST /api/tags` - create a tag
+- `DELETE /api/tags/:id` - delete a tag
+
+### `playlist_likes`
+- `POST /api/playlist_likes` - like a playlist
+- `DELETE /api/playlist_likes/:id` - unlike a playlist
+
 ### `track_likes`
-- `GET /api/track_likes` - returns likes for track
-- `POST /api/playlists` - create playlist
-- `PATCH /api/playlists/:id` - edit playlist
-- `DELETE /api/playlists/:id` - delete playlist
+- `POST /api/track_likes` - like a track
+- `DELETE /api/track_likes/:id` - unlike a track
+
+### `user_follows`
+- `POST /api/user_follows` - follow a user
+- `DELETE /api/user_follows/:id` - unfollow a user
+
+### `track_reposts`
+- `POST /api/track_reposts` - repost a track
+- `DELETE /api/track_reposts/:id` - delete track repost
+
+### `playlist_reposts`
+- `POST /api/playlist_reposts` - repost a playlist
+- `DELETE /api/playlist_reposts/:id` - delete playlist repost
+
+### `playlist_reposts`
+- `POST /api/playlist_reposts` - repost a playlist
+- `DELETE /api/playlist_reposts/:id` - delete playlist repost

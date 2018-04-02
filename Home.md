@@ -9,4 +9,3 @@ Welcome to the noize_nimbus wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)

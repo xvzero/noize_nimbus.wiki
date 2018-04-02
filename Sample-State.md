@@ -16,13 +16,13 @@
         country: "",
         bio: "",
         tracks: [1,2],
-        ****************** //bonus
+        // *********bonus*********
         playlists: [1,2],
         posts: [1,2],
         likes: [1,2],
         followers: [2,3],
         following: [2,3]
-        ****************** //bonus
+        // *********bonus*********
       },
       ...
     },

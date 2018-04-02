@@ -78,21 +78,34 @@ _**BONUS**_
   - `has_many` `likes`
   - `has_many` `tags`
 
-## reposts
+## track_reposts
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
 | author_id | integer | not null |
 | track_id | integer | not null |
-| description | text |  |
 | created_at | datetime | not null |
-| song_timestamp | integer | not null |
+
+- associations
+  - `belongs_to` `user`
+  - `belongs_to` `track`
+
+## playlist_reposts
+| column | data type | details |
+| :------------ | :------------ | :------------ |
+| id | integer | not null, primary key |
+| author_id | integer | not null |
+| playlist_id | integer | not null |
+| created_at | datetime | not null |
+
+- associations
+  - `belongs_to` `user`
+  - `belongs_to` `playlist`
 
 ## tags
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| tag_id | integer | not null |
 | description | string | not null |
 
 ## track_likes
@@ -102,6 +115,10 @@ _**BONUS**_
 | user_id | integer | not null |
 | track_id | integer | not null |
 
+- associations
+  - `belongs_to` `user`
+  - `belongs_to` `track`
+
 ## playlist_likes
 | column | data type | details |
 | :------------ | :------------ | :------------ |
@@ -109,12 +126,20 @@ _**BONUS**_
 | user_id | integer | not null |
 | playlist_id | integer | not null |
 
+- associations
+  - `belongs_to` `user`
+  - `belongs_to` `playlist`
+
 ## user_follows
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
 | user_id | integer | not null |
-| user_id | integer | not null |
+| follower_id | integer | not null |
+
+- associations
+  - `belongs_to` `user`
+  - `belongs_to` `follower`
 
 ## track_tags
 | column | data type | details |
@@ -123,6 +148,10 @@ _**BONUS**_
 | track_id | integer | not null |
 | tag_id | integer | not null |
 
+- associations
+  - `belongs_to` `track`
+  - `belongs_to` `tag`
+
 ## playlist_tags
 | column | data type | details |
 | :------------ | :------------ | :------------ |
@@ -130,18 +159,6 @@ _**BONUS**_
 | playlist_id | integer | not null |
 | tag_id | integer | not null |
 
-## track_reposts
-| column | data type | details |
-| :------------ | :------------ | :------------ |
-| id | integer | not null, primary key |
-| track_id | integer | not null |
-| user_id | integer | not null |
-| created_at | datetime | not null |
-
-## playlist_reposts
-| column | data type | details |
-| :------------ | :------------ | :------------ |
-| id | integer | not null, primary key |
-| playlist_id | integer | not null |
-| user_id | integer | not null |
-| created_at | datetime | not null |
+- associations
+  - `belongs_to` `playlist`
+  - `belongs_to` `tag`

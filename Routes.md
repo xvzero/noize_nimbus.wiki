@@ -14,14 +14,14 @@
 - `GET /api/users` - returns users for search feature
 - `POST /api/users` - sign up
 
-## `session`
+### `session`
 - `POST /api/session` - login
 - `DELETE /api/session` - logout
 
 ### `tracks`
 - `GET /api/tracks` - returns tracks for search feature
 - `GET /api/tracks/:id` - returns track
-- `POST /api/tracks` - creates track
+- `POST /api/tracks` - create track
 - `PATCH /api/tracks/:id` - edit a track
 - `DELETE /api/tracks/:id` - delete a track
 

@@ -64,7 +64,3 @@
 ### `playlist_reposts`
 - `POST /api/playlist_reposts` - repost a playlist
 - `DELETE /api/playlist_reposts/:id` - delete playlist repost
-
-### `playlist_reposts`
-- `POST /api/playlist_reposts` - repost a playlist
-- `DELETE /api/playlist_reposts/:id` - delete playlist repost

@@ -7,8 +7,9 @@
       1: {
         id: 1,
         email: "email1",
-        password_digest:
-        profile_url: "noizenimbus.com/custom_url"
+        password_digest: "password_digest",
+        session_token: "session_token",
+        profile_url: "noizenimbus.com/custom_url",
         profile_img_url: "profile_img_url1",
         first_name: "",
         last_name: "",
@@ -18,7 +19,7 @@
         tracks: [1,2],
         // *********bonus*********
         playlists: [1,2],
-        posts: [1,2],
+        reposts: [1,2],
         likes: [1,2],
         followers: [2,3],
         following: [2,3]
@@ -69,6 +70,7 @@
         image_url: "image_url",
         date_created: 20180401,
         tracks: [1,2,3],
+        reposts: [1,2,3],
         likes: [1,2,3]
       },
       ...

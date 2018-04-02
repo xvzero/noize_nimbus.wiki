@@ -35,12 +35,12 @@
         description: "i made this",
         song_img_url: "song_img_url",
         date_created: 20180401,
-        ****************** //bonus
+        // *********bonus*********
         tags: ["tag1", "tag2", "tag3"],
         reposts: [1,2,3]
         likes: [1,2,3],
         plays: 1
-        ****************** //bonus
+        // *********bonus*********
       }
       ...
     },
@@ -51,13 +51,13 @@
         track_id: 1,
         date_created: 20180401,
         description: "comment"
-        ****************** //bonus
-        song_time_stamp: 60,
-        ****************** //bonus
+        // *********bonus*********
+        song_time: 60
+        // *********bonus*********
       }
       ...
     },
-    ****************** //bonus
+    // *********bonus*********
     playlists: {
       1: {
         id: 1,
@@ -73,7 +73,7 @@
       },
       ...
     },
-    ****************** //bonus
+    // *********bonus*********
   },
   ui: {
     loading: true/false

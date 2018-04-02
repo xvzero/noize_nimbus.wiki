@@ -1,4 +1,4 @@
-## NoizeNimbus Component Hierarchy
+# NoizeNimbus Component Hierarchy
 
 ## General
 - `App`

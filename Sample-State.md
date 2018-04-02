@@ -16,11 +16,13 @@
         country: "",
         bio: "",
         tracks: [1,2],
+        ****************** //bonus
         playlists: [1,2],
         posts: [1,2],
         likes: [1,2],
         followers: [2,3],
         following: [2,3]
+        ****************** //bonus
       },
       ...
     },
@@ -29,13 +31,17 @@
         id: 1,
         title: "track1",
         genre: "edm",
-        tags: ["tag1", "tag2", "tag3"],
         description: "i made this",
         song_img_url: "song_img_url",
         date_created: 20180401,
-        likes: 1,
+        ****************** //bonus
+        tags: ["tag1", "tag2", "tag3"],
+        reposts: [1,2,3]
+        likes: [1,2,3],
         plays: 1
+        ****************** //bonus
       }
+      ...
     },
     comments: {
       1: {
@@ -43,29 +49,35 @@
         author_id: 1,
         track_id: 1,
         date_created: 20180401,
-        song_time_stamp: 60,
         description: "comment"
+        ****************** //bonus
+        song_time_stamp: 60,
+        ****************** //bonus
       }
       ...
     },
+    ****************** //bonus
     playlists: {
       1: {
         id: 1,
         author_id: 1,
         tracks: [1,2,3],
-        likes: 
-      }
+        likes: [1,2,3]
+      },
+      ...
     },
+    ****************** //bonus
   },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["incorrect username/password combination"],
-    signup: ["email already taken"],
+    signup: ["email already taken"]
   },
   session: {
     id: 1,
     email: "email1"
   }
+}
 ```

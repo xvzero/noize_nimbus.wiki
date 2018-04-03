@@ -7,10 +7,7 @@
 - `/profileUrl` **- user profile**
 - `/profileUrl/tracks` **- user tracks**
 
-***
 **FRONTEND BONUS**
-***
-
 
 - `/profileUrl/playlists` _- user playlists_
 - `/profileUrl/reposts` _- user reposts_
@@ -32,14 +29,12 @@
 - `DELETE /api/tracks/:id` - delete a track
 
 ### `comments`
-- `GET /api/tracks/:track_id/comments` - returns comments for track
+- `GET /api/comments` - returns comments for track
 - `POST /api/tracks/:track_id/comments` - create comment for track
-- `PATCH /api/tracks/:track_id/comments/:id` - edit comment for track
-- `DELETE /api/tracks/:track_id/comments/:id` - delete comment for track
+- `PATCH /api/comments/:id` - edit comment for track
+- `DELETE /api/comments/:id` - delete comment for track
 
-***
 **BONUS**
-***
 
 ### `playlists`
 - `GET /api/playlists` - returns playlists for search feature

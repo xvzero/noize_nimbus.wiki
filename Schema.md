@@ -68,7 +68,7 @@ _**BONUS**_
 | title | string | not null |
 | genre | string | not null |
 | description | text |  |
-| img_url | string |  |
+| playlist_img_url | string |  |
 | created_at | datetime | not null |
 
 - associations

@@ -67,8 +67,8 @@
         genre: "electronic",
         tags: ["tag1", "tag2", "tag3"],
         description: "it's lit",
-        image_url: "image_url",
-        date_created: 20180401,
+        playlist_img_url: "playlist_img_url",
+        created_at: 20180401,
         tracks: [1,2,3],
         reposts: [1,2,3],
         likes: [1,2,3]

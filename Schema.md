@@ -9,7 +9,7 @@
 | session_token | string | not null, indexed, unique |
 | profile_url | string | not null, indexed, unique |
 | age | integer | not null |
-| profile_img_url | string  |   |
+| profile_img_url | string  | not null |
 | first_name  | string  |   |
 | last_name  | string  |   |
 | city  | string  |   |
@@ -33,8 +33,12 @@
 | title | string | not null |
 | genre | string | not null |
 | description | text |  |
-| track_img_url | string |  |
+| track_img_url | string | not null |
+| audiofile_url | string | not null |
 | created_at | datetime | not null |
+
+- foreign keys
+  - `author_id` references `users`
 
 - associations
   - **`belongs_to` `user`** //required
@@ -49,9 +53,13 @@
 | id | integer | not null, primary key |
 | author_id | integer | not null, foreign key |
 | track_id | integer | not null, foreign key |
-| description | text |  |
+| description | text | not null |
 | created_at | datetime | not null |
-| track_timestamp | integer | not null |
+| _track_timestamp_ | _integer_ | _not null_ |
+
+- foreign keys
+  - `author_id` references `users`
+  - `track_id` references `tracks`
 
 - associations
   - **`belongs_to` `author`** //required
@@ -69,8 +77,11 @@ _**BONUS**_
 | title | string | not null |
 | genre | string | not null |
 | description | text |  |
-| playlist_img_url | string |  |
+| playlist_img_url | string | not null |
 | created_at | datetime | not null |
+
+- foreign keys
+  - `author_id` references `users`
 
 - associations
   - `belongs_to` `user`
@@ -87,6 +98,10 @@ _**BONUS**_
 | track_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 
+- foreign keys
+  - `author_id` references `users`
+  - `track_id` references `tracks`
+
 - associations
   - `belongs_to` `user`
   - `belongs_to` `track`
@@ -99,6 +114,9 @@ _**BONUS**_
 | playlist_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 
+- foreign keys
+  - `author_id` references `users`
+  - `track_id` references `tracks`
 - associations
   - `belongs_to` `user`
   - `belongs_to` `playlist`

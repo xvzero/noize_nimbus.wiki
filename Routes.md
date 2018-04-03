@@ -1,5 +1,8 @@
 # NoizeNimbus Routes
 
+## HTML
+- `GET /` `StaticPagesController#root`
+
 ## Frontend Routes
 - `/` **- splash page**
 - `/stream` **- home page**

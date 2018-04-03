@@ -11,6 +11,7 @@
         session_token: "session_token",
         profile_url: "noizenimbus.com/custom_url",
         profile_img_url: "profile_img_url1",
+        age: 21,
         first_name: "",
         last_name: "",
         city: "",

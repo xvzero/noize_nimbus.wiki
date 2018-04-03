@@ -7,6 +7,12 @@
   - `Footer`
   - `ProgressBar`
 
+## Progress Bar
+- `ProgressBarContainer`
+  - `ProgressBar`
+
+![](https://i.imgur.com/QvWqvAv.png)
+
 ## Session Form
 - `SessionFormContainer`
   - `SessionForm`

@@ -35,7 +35,7 @@
         genre: "edm",
         description: "i made this",
         track_img_url: "track_img_url",
-        date_created: 20180401,
+        created_at: 20180401,
         // *********bonus*********
         tags: ["tag1", "tag2", "tag3"],
         reposts: [1,2,3]
@@ -50,7 +50,7 @@
         id: 1,
         author_id: 1,
         track_id: 1,
-        date_created: 20180401,
+        created_at: 20180401,
         description: "comment"
         // *********bonus*********
         track_timestamp: 60

@@ -116,7 +116,8 @@ _**BONUS**_
 
 - foreign keys
   - `author_id` references `users`
-  - `track_id` references `tracks`
+  - `playlist_id` references `playlists`
+
 - associations
   - `belongs_to` `user`
   - `belongs_to` `playlist`
@@ -134,6 +135,10 @@ _**BONUS**_
 | user_id | integer | not null, foreign key |
 | track_id | integer | not null, foreign key |
 
+- foreign keys
+  - `user_id` references `users`
+  - `track_id` references `tracks`
+
 - associations
   - `belongs_to` `user`
   - `belongs_to` `track`
@@ -144,6 +149,10 @@ _**BONUS**_
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | playlist_id | integer | not null, foreign key |
+
+- foreign keys
+  - `user_id` references `users`
+  - `playlist_id` references `playlists`
 
 - associations
   - `belongs_to` `user`
@@ -156,6 +165,10 @@ _**BONUS**_
 | user_id | integer | not null, foreign key |
 | follower_id | integer | not null, foreign key |
 
+- foreign keys
+  - `user_id` references `users`
+  - `follower_id` references `users`
+
 - associations
   - `belongs_to` `user`
   - `belongs_to` `follower`
@@ -167,6 +180,10 @@ _**BONUS**_
 | track_id | integer | not null, foreign key |
 | tag_id | integer | not null, foreign key |
 
+- foreign keys
+  - `track_id` references `tracks`
+  - `tag_id` references `tags`
+
 - associations
   - `belongs_to` `track`
   - `belongs_to` `tag`
@@ -177,6 +194,10 @@ _**BONUS**_
 | id | integer | not null, primary key |
 | playlist_id | integer | not null, foreign key |
 | tag_id | integer | not null, foreign key |
+
+- foreign keys
+  - `playlist_id` references `playlists`
+  - `tag_id` references `tags`
 
 - associations
   - `belongs_to` `playlist`

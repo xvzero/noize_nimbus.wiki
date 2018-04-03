@@ -50,7 +50,7 @@
 | track_id | integer | not null |
 | description | text |  |
 | created_at | datetime | not null |
-| song_timestamp | integer | not null |
+| track_timestamp | integer | not null |
 
 - associations
   - **`belongs_to` `author`** //required

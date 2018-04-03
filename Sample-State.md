@@ -86,8 +86,10 @@
     signup: ["email already taken"]
   },
   session: {
-    id: 1,
-    email: "email1"
+    currentUser: {
+      id: 1,
+      email: "email1"
+    }
   }
 }
 ```

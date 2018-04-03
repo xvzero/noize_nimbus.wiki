@@ -32,7 +32,7 @@
 | title | string | not null |
 | genre | string | not null |
 | description | text |  |
-| img_url | string |  |
+| track_img_url | string |  |
 | created_at | datetime | not null |
 
 - associations

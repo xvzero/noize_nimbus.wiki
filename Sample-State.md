@@ -34,7 +34,7 @@
         title: "track1",
         genre: "edm",
         description: "i made this",
-        song_img_url: "song_img_url",
+        track_img_url: "track_img_url",
         date_created: 20180401,
         // *********bonus*********
         tags: ["tag1", "tag2", "tag3"],

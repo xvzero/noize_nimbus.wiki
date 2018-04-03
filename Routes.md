@@ -4,16 +4,16 @@
 - `/` **- splash page**
 - `/stream` **- home page**
 - `/upload` **- song upload**
-- `/:profileUrl` **- user profile**
-- `/:profileUrl/tracks` **- user tracks**
+- `/profileUrl` **- user profile**
+- `/profileUrl/tracks` **- user tracks**
 
 ***
 **FRONTEND BONUS**
 ***
 
 
-- `/:profileUrl/playlists` _- user playlists_
-- `/:profileUrl/reposts` _- user reposts_
+- `/profileUrl/playlists` _- user playlists_
+- `/profileUrl/reposts` _- user reposts_
 
 ## API Endpoints
 ### `users`

@@ -29,7 +29,7 @@
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| author_id | integer | not null |
+| author_id | integer | not null, foreign key |
 | title | string | not null |
 | genre | string | not null |
 | description | text |  |
@@ -47,8 +47,8 @@
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| author_id | integer | not null |
-| track_id | integer | not null |
+| author_id | integer | not null, foreign key |
+| track_id | integer | not null, foreign key |
 | description | text |  |
 | created_at | datetime | not null |
 | track_timestamp | integer | not null |
@@ -65,7 +65,7 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| author_id | integer | not null |
+| author_id | integer | not null, foreign key |
 | title | string | not null |
 | genre | string | not null |
 | description | text |  |
@@ -83,8 +83,8 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| author_id | integer | not null |
-| track_id | integer | not null |
+| author_id | integer | not null, foreign key |
+| track_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 
 - associations
@@ -95,8 +95,8 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| author_id | integer | not null |
-| playlist_id | integer | not null |
+| author_id | integer | not null, foreign key |
+| playlist_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 
 - associations
@@ -113,8 +113,8 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| user_id | integer | not null |
-| track_id | integer | not null |
+| user_id | integer | not null, foreign key |
+| track_id | integer | not null, foreign key |
 
 - associations
   - `belongs_to` `user`
@@ -124,8 +124,8 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| user_id | integer | not null |
-| playlist_id | integer | not null |
+| user_id | integer | not null, foreign key |
+| playlist_id | integer | not null, foreign key |
 
 - associations
   - `belongs_to` `user`
@@ -135,8 +135,8 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| user_id | integer | not null |
-| follower_id | integer | not null |
+| user_id | integer | not null, foreign key |
+| follower_id | integer | not null, foreign key |
 
 - associations
   - `belongs_to` `user`
@@ -146,8 +146,8 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| track_id | integer | not null |
-| tag_id | integer | not null |
+| track_id | integer | not null, foreign key |
+| tag_id | integer | not null, foreign key |
 
 - associations
   - `belongs_to` `track`
@@ -157,8 +157,8 @@ _**BONUS**_
 | column | data type | details |
 | :------------ | :------------ | :------------ |
 | id | integer | not null, primary key |
-| playlist_id | integer | not null |
-| tag_id | integer | not null |
+| playlist_id | integer | not null, foreign key |
+| tag_id | integer | not null, foreign key |
 
 - associations
   - `belongs_to` `playlist`

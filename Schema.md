@@ -8,6 +8,7 @@
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
 | profile_url | string | not null, indexed, unique |
+| age | integer | not null |
 | profile_img_url | string  |   |
 | first_name  | string  |   |
 | last_name  | string  |   |

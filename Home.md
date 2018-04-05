@@ -2,7 +2,7 @@ Welcome to the noize_nimbus wiki!
 
 # NoizeNimbus proposal
 
-[NoizeNimbus Heroku]() (this link doesn't work yet)
+[NoizeNimbus Heroku](https://noize-nimbus.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
